@@ -21,8 +21,8 @@ local Range=5
 local Speed=12
 
 -- Add your own Roblox animation asset ID here
-local EmoteAssetId="rbxassetid://PASTE_ASSET_ID_HERE"
-local EmoteSpeed=1
+local EmoteAssetId="rbxassetid://122587786938702"
+local EmoteSpeed=10
 local EmoteTrack=nil
 
 local AntiSit=false
